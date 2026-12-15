@@ -1,0 +1,4 @@
+pip install keyboard pillow google-genai
+python -m pip install keyboard pillow google-genai
+pythonw
+
